@@ -11,13 +11,13 @@ import gay_color_maps as gcm
 ### Paths ###
 #############
 root = Path("../").resolve()
-tree_dir = Path("/Users/dexbhadra/Documents/delphi/input_z4p5Tree_files/binary_tree_n_progenitors_mh8to14_2_not_mine")
+tree_dir = Path("/Users/dexbhadra/NotIcloud/delphi/input_z4p5Tree_files/binary_tree_n_progenitors_mh8to14_2_not_mine")
 results = root / "Results_600"
-zgrid = Path("/Users/dexbhadra/Documents/delphi/input_z4p5Tree_files/redshift_grid_mh8to14.bin")
+zgrid = Path("/Users/dexbhadra/NotIcloud/delphi/input_z4p5Tree_files/redshift_grid_mh8to14.bin")
 models = {"fiducial", "eSFE", "eIMF"}
 
-path_merger_tree = Path("/Users/dexbhadra/Documents/delphi/input_z4p5Tree_files/binary_tree_n_progenitors_mh8to14_2_not_mine") / "merger_tree"
-path_redshifts = Path("/Users/dexbhadra/Documents/delphi/input_z4p5Tree_files/redshift_grid_mh8to14.bin")
+path_merger_tree = Path("/Users/dexbhadra/NotIcloud/delphi/input_z4p5Tree_files/binary_tree_n_progenitors_mh8to14_2_not_mine") / "merger_tree"
+path_redshifts = Path("/Users/dexbhadra/NotIcloud/delphi/input_z4p5Tree_files/redshift_grid_mh8to14.bin")
 
 Om, Ob, Ode, h = 0.30966, 0.04897, 0.68885, 0.6766
 G, Msun, Mpc = 6.67e-8, 2.0e33, 3.086e24
@@ -25,9 +25,9 @@ a_grain, rho_grain, spin = 5.0e-6, 2.25, 0.04
 lam_A, c_A = 1500.0, 2.9979e18
 H0_cgs = h * 1e7 / Mpc
 
-gotberg19_path = Path("/Users/dexbhadra/Documents/delphi/delphi25_valentin/600_trees/goetberg19")
-sb99_path = Path("/Users/dexbhadra/Documents/delphi/published_runs_SB99")
-pysb_path = Path("/Users/dexbhadra/Documents/delphi/delphi25_valentin/strippers/data_pysb99/pysb99")
+gotberg19_path = Path("/Users/dexbhadra/NotIcloud/delphi/delphi25_valentin/600_trees/goetberg19")
+sb99_path = Path("/Users/dexbhadra/NotIcloud/delphi/published_runs_SB99")
+pysb_path = Path("/Users/dexbhadra/NotIcloud/delphi/delphi25_valentin/strippers/data_pysb99/pysb99")
 metallicities = ["0.014", "0.006", "0.002", "0.0002"]                         # the four G19 metallicities (0.014 = solar)
 suffix = {"0.014": "014", "0.006": "006", "0.002": "002", "0.0002": "0002"}   # file name endings of nbrs*.dat and q*.dat
 c_A = 2.99792458e18            # speed of light [Angstrom / s]
